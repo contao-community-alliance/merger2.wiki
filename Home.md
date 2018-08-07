@@ -1,5 +1,4 @@
-Welcome to the merger2 wiki!
+Willkommen beim merger² wiki!
+Welcome to the merger² wiki!
 
-[de/uebersicht.md](Übersicht)
-
-[Übersicht](de/uebersicht.md)
+[Deutsch](uebersicht.md)
