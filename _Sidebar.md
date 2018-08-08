@@ -1,4 +1,4 @@
-### [Home](Home.md)
+### [Home](Home)
 
 ### Deutsch
 * [Übersicht](Übersicht.md)
