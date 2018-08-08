@@ -1,9 +1,9 @@
 ### [Home](Home)
 
 ### Deutsch
-* [Übersicht](Übersicht.md)
-* [Installation](Installation.md)
-* [Einrichtung](Einrichtung.md)
-* [Beispiele](Beispiele.md)
+* [Übersicht](Übersicht)
+* [Installation](Installation)
+* [Einrichtung](Einrichtung)
+* [Beispiele](Beispiele)
 
 ### English
