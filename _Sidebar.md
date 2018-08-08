@@ -1,6 +1,6 @@
 ### Deutsch
 * [Übersicht](Übersicht.md)
-* [Installtion](Installtion.md)
+* [Installation](Installation.md)
 * [Einrichtung](Einrichtung.md)
 * [Beispiele](Beispiele.md)
 
