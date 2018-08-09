@@ -1,6 +1,6 @@
 # Installation
 
-Nach der erfolgreichen Installation steht die Erweiterung merger² in den Frontend-Moduln des Themes in der Rubrik "Verschiedenes" bereit und kann [konfiguriert](Konfiguration.md) werden.
+Nach der erfolgreichen Installation steht die Erweiterung merger² in den Frontend-Moduln des Themes in der Rubrik "Verschiedenes" bereit und kann [konfiguriert](Konfiguration) werden.
 
 ## Contao 4
 
