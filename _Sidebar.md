@@ -3,7 +3,7 @@
 ### Deutsch
 * [Übersicht](Übersicht)
 * [Installation](Installation)
-* [Einrichtung](Einrichtung)
+* [Konfiguration](Konfiguration)
 * [Bedingungen](Bedingungen)
 * [Beispiele](Beispiele)
 
