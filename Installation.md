@@ -18,4 +18,4 @@ Nicht vergessen ein Update der DB anzustoßen.
 
 Für Contao 3 (ab Version 3.2-dev) steht der merger² in der Version 3.0.x zur Verfügung.
 
-Der merger² kann entweder über die Erweiterungsverwaltung von Contao (ER2) installiert werden, indem in der Suche `merger2` eingegeben wird - die Erweiterung ist im ER hier zu finden [merger2](https://contao.org/de/erweiterungsliste/view/merger2.de.html) (bis Version 3.0.8) - oder über die Paketverwaltung (Composer) über die Eingabe von `contao-community-alliance/merger` (ab Version 3.0.9).
+Der merger² kann entweder über die Erweiterungsverwaltung von Contao (ER2) installiert werden, indem in der Suche `merger2` eingegeben wird - die Erweiterung ist im ER hier zu finden [merger2](https://contao.org/de/erweiterungsliste/view/merger2.de.html) (bis Version 3.0.8) - oder über die Paketverwaltung (Composer) über die Eingabe von `contao-community-alliance/merger2` (ab Version 3.0.9).
