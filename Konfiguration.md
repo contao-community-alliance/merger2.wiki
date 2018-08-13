@@ -13,9 +13,9 @@ Der Modus bestimmt, auf welche Weise ein Set aus Bedingungen ausgewertet wird. D
 
 Auswahl | Beschreibung
 ----------------------------|------------------------------------------
-Alle auswerten | Hier werden - wie der Name sagt - alle Bedingungen eines Regelsets abgearbeitet bzw. ausgewertet.
-Bis zum Ersten, dessen Bedingung als "falsch" ausgewertet wird. | Die Abarbeitung des Regelsets, wenn die erste Bedingung als "falsch" auswertet wird - das kann zum Beispiel...
-Bis zum Ersten, dessen Bedingung als "wahr" ausgewertet wird. | Abarbeitung des Regelsets, wenn die erste Bedingung als "wahr" auswertet wird - das kann zum Beispiel...
+**Alle auswerten**| Hier werden - wie der Name sagt - alle Bedingungen eines Regelsets abgearbeitet bzw. ausgewertet.
+**Bis zum Ersten, dessen Bedingung als "falsch" ausgewertet wird.**| Die Abarbeitung des Regelsets, wenn die erste Bedingung als "falsch" auswertet wird - das kann zum Beispiel...
+**Bis zum Ersten, dessen Bedingung als "wahr" ausgewertet wird.**| Abarbeitung des Regelsets, wenn die erste Bedingung als "wahr" auswertet wird - das kann zum Beispiel...
 
 ## Inhalte und Bedingungen
 
@@ -27,11 +27,11 @@ Ideen für Einstellungen und den Einsatz des merger² sind in den [Beispielen](B
 
 Auswahl | Beschreibung
 ----------------------------|------------------------------------------
-Artikel | Ausgehend von der aktuell angezeigten Seite, wird ein dort vorhandener Artikel angezeigt.  Die Zuordnung des Artikels zu einer Layoutspalte wird vom merger² übrschrieben, so dass im Layout statt die Auswahl "Artikel" nun nur noch das merger²-Modul notwendig ist. Die Anzeige kann über die Bedingungen gesteuert werden.
-Artikel von Elternseite erben | Ausgehend von der aktuell angezeigten Seite, wird in der Elternseite nach einem Artikel gesucht. Hat dieser Artikel die Option "vererbbar" gesetzt, wird dieser angezeigt. Die Anzeige kann über die Bedingungen gesteuert werden.
-Artikel von Elternseite bis zur Wurzel erben | Ausgehend von der aktuell angezeigten Seite, wird in der Elternseite nach einem Artikel gesucht - wird dort keiner gefunden wird der Seitenbaum bist zur Wurzelseite nach einem Artikel verfolgt. Hat dieser Artikel die Option "vererbbar" gesetzt, wird dieser angezeigt. Die Anzeige kann über die Bedingungen gesteuert werden.
-Artikel der Seite <em>oder</em> Artikel von Elternseite erben | Diese Option ist eine Zusamenführung aus "Artikel" und "Artikel von Elternseite erben". Die Anzeige kann über die Bedingungen gesteuert werden.
-Artikel der Seite <em>oder</em> Artikel von Elternseite bis zur Wurzel erben | Diese Option ist eine Zusamenführung aus "Artikel" und "Artikel von Elternseite bis zur Wurzel erben". Die Anzeige kann über die Bedingungen gesteuert werden.
+**Artikel**| Ausgehend von der aktuell angezeigten Seite, wird ein dort vorhandener Artikel angezeigt.  Die Zuordnung des Artikels zu einer Layoutspalte wird vom merger² übrschrieben, so dass im Layout statt die Auswahl "Artikel" nun nur noch das merger²-Modul notwendig ist. Die Anzeige kann über die Bedingungen gesteuert werden.
+**Artikel von Elternseite erben**| Ausgehend von der aktuell angezeigten Seite, wird in der Elternseite nach einem Artikel gesucht. Hat dieser Artikel die Option "vererbbar" gesetzt, wird dieser angezeigt. Die Anzeige kann über die Bedingungen gesteuert werden.
+**Artikel von Elternseite bis zur Wurzel erben**| Ausgehend von der aktuell angezeigten Seite, wird in der Elternseite nach einem Artikel gesucht - wird dort keiner gefunden wird der Seitenbaum bist zur Wurzelseite nach einem Artikel verfolgt. Hat dieser Artikel die Option "vererbbar" gesetzt, wird dieser angezeigt. Die Anzeige kann über die Bedingungen gesteuert werden.
+**Artikel der Seite <em>oder</em> Artikel von Elternseite erben**| Diese Option ist eine Zusamenführung aus "Artikel" und "Artikel von Elternseite erben". Die Anzeige kann über die Bedingungen gesteuert werden.
+**Artikel der Seite <em>oder</em> Artikel von Elternseite bis zur Wurzel erben**| Diese Option ist eine Zusamenführung aus "Artikel" und "Artikel von Elternseite bis zur Wurzel erben". Die Anzeige kann über die Bedingungen gesteuert werden.
 Module | Bei dieser Option kann ein angelegtes FE-Modul aus allen vorhandenen Themes ausgewählt werden. Die Anzeige kann über die Bedingungen gesteuert werden.
 
 ### Bedingungen
@@ -45,9 +45,9 @@ Die Bedingungen bestimmen, ob ein Inhalt angezeigt wird oder nicht. Jede Bedingu
 Folgende Funktionen stehen für die Bedingungen zur Verfügung (siehe auch [Reference](README#condition-reference)):
 
 Funktion | Parameter | Beschreibung
----------|-------------------------------|-----------------------------
-**articleExists**|**column** Spalten- oder Sektionname.<br>**includeUnpublished** Wenn "true" werden auch unveröffentlichte Artikel ausgewertet.|Testet, ob ein Artikel in einer Spalte oder Sektion existiert;<br>z.B. articleExists(main) oder articleExists(right,1)
-**children**|**count** Anzahl der Kinderseiten<br>**includeUnpublished** Wenn "true" werden auch unveröffentlichte Artikel ausgewertet.|Testet, ob eine Seite eine festgelegte Anzahl von Kinderseiten hat;<br>z.B. children(3)
+---------|---------------------------|---------------------------------
+**articleExists**|**column** Spalten- oder Sektionname.<br>**includeUnpublished** Wenn "true", werden auch unveröffentlichte Artikel ausgewertet.|Testet, ob ein Artikel in einer Spalte oder Sektion existiert;<br>z.B. articleExists(main) oder articleExists(right,1)
+**children**|**count** Anzahl der Kinderseiten<br>**includeUnpublished** Wenn "true", werden auch unveröffentlichte Artikel ausgewertet.|Testet, ob eine Seite eine festgelegte Anzahl von Kinderseiten hat;<br>z.B. children(3)
 **depth**|**value** Tiefe einer Seite mit Vergleichsoperator|Testet, ob eine Seite in einer bestimmten Tiefe/Ebene ist;<br>z.B. depth(>2) oder depth(=3) oder mit Verknüpfung: depth(>1) && depth(<4)
 **isMobile**|**cookieOnly** Wenn "true" wird nur der Wert TL_VIEW ausgewertet. Andernfalls könnte der User-Agent die mobile Ansicht aktivieren, wenn ein mobiles Layout vorhanden ist.|Testet, ob die Seite als mobile Variante ausgegeben wird;<br>z.B. isMobile() oder isMobile(1) - als Umkehrung: !isMobile()
 **language**|**language** Sprache der Seite (ISO-Kürzel)| Testet die Sprache der Seite;<br>z.B language(en)
