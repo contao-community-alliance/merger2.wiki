@@ -39,7 +39,7 @@ Module | Bei dieser Option kann ein angelegtes FE-Modul aus allen vorhandenen Th
 Die Bedingungen bestimmen, ob ein Inhalt angezeigt wird oder nicht. Jede Bedingung ist ein Ausdruck, der verschiedene Funktionen enthalten kann. Die Funktionen können kombiniert werden mit
 
 * **&&** als AND
-* **||** als NOT
+* **||** als OR
 * **!** als NOT.
 
 Folgende Funktionen stehen für die Bedingungen zur Verfügung (siehe auch [Reference](README#condition-reference)):
@@ -52,10 +52,10 @@ Funktion | Parameter | Beschreibung
 **isMobile**|**cookieOnly** Wenn "true" wird nur der Wert TL_VIEW ausgewertet. Andernfalls könnte der User-Agent die mobile Ansicht aktivieren, wenn ein mobiles Layout vorhanden ist.|Testet, ob die Seite als mobile Variante ausgegeben wird;<br>z.B. isMobile() oder isMobile(1) - als Umkehrung: !isMobile()
 **language**|**language** Sprache der Seite (ISO-Kürzel)| Testet die Sprache der Seite;<br>z.B language(en)
 **page**|**pageId** Seiten-ID oder Alias|Testet eine Seite auf seine ID oder den Alias;<br>z.B. page(1) oder page(home)
-**pageInPath**|**pageId** Seiten-ID oder Alias|Testet eine Seite auf seine ID oder den Alias;<br>z.B. page(1) oder page(home)
+**pageInPath**|**pageId** Seiten-ID oder Alias|Testet, ob eine Seite im Seitenpfad einer anderen Seite mit ID oder den Alias gehört;<br>z.B. page(1) oder page(home)
 **platform**|**platform** Plattform-Typ: desktop, tablet, smartphone or mobile| Testet den Platform-Typ des Browsers;<br>z.B. platform(tablet)
 **root**|**pageId** Seiten-ID oder Alias|Testet, ob eine Seite zu einer Wurzelseite gehört;<br>z.B. root(1) oder root(home)
 
 ## Template
 
-In den Templateeinstellungen gibt es neben der Auswahl des Ausgabetemplates (merger_default.html5) noch eine Option "Container einfügen". Mit Aktivierung dieser Option, werden die Eingaben für eine CSS-ID/Klasse frei gegeben und die Ausgabe des merger²-Moduls in einen Modul-Container (mod_merger2.html5) gesetzt.
+In den Templateeinstellungen gibt es neben der Auswahl des Ausgabetemplates (merger_default.html5) noch eine Option "Container einfügen". Mit Aktivierung dieser Option, werden die Eingaben für eine CSS-ID/Klasse frei gegeben und die Ausgabe des Merger²-Moduls in einen Modul-Container (mod_merger2.html5) gesetzt.
