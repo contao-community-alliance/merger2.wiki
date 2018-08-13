@@ -48,7 +48,7 @@ Funktion | Parameter | Beschreibung
 ---------|---------------------------|---------------------------------
 **articleExists**|**column** Spalten- oder Sektionname.<br>**includeUnpublished** Wenn "true", werden auch unveröffentlichte Artikel ausgewertet.|Testet, ob ein Artikel in einer Spalte oder Sektion existiert;<br>z.B. articleExists(main) oder articleExists(right,1)
 **children**|**count** Anzahl der Kinderseiten<br>**includeUnpublished** Wenn "true", werden auch unveröffentlichte Artikel ausgewertet.|Testet, ob eine Seite eine festgelegte Anzahl von Kinderseiten hat;<br>z.B. children(3)
-**depth**|**value** Tiefe einer Seite mit Vergleichsoperator|Testet, ob eine Seite in einer bestimmten Tiefe/Ebene ist;<br>z.B. depth(>2) oder depth(=3) oder mit Verknüpfung: depth(>1) && depth(<4)
+**depth**|**value** Tiefe einer Seite mit Vergleichsoperator:<br> <, >, <= ,>= , !=, <>|Testet, ob eine Seite in einer bestimmten Tiefe/Ebene ist;<br>z.B. depth(>2) oder depth(=3) oder mit Verknüpfung: depth(>1) && depth(<=4)
 **isMobile**|**cookieOnly** Wenn "true" wird nur der Wert TL_VIEW ausgewertet. Andernfalls könnte der User-Agent die mobile Ansicht aktivieren, wenn ein mobiles Layout vorhanden ist.|Testet, ob die Seite als mobile Variante ausgegeben wird;<br>z.B. isMobile() oder isMobile(1) - als Umkehrung: !isMobile()
 **language**|**language** Sprache der Seite (ISO-Kürzel)| Testet die Sprache der Seite;<br>z.B language(en)
 **page**|**pageId** Seiten-ID oder Alias|Testet eine Seite auf seine ID oder den Alias;<br>z.B. page(1) oder page(home)
