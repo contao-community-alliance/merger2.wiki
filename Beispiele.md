@@ -40,3 +40,7 @@ Ziel ist für Desktop oder Mobil unterschiedliche FE-Module anzuzeigen - das kö
 
 * in Themes > FE-Module ein Merger²-Modul anlegen mit<br>Modus: "Bis zum Ersten, dessen Bedingung als "wahr" ausgewertet wird."<br>Inhalt 1: "Module GMap Desktop"<br>Bedingung 1: !isMobile()<br>Inhalt 2: "Module GMap Mobil"<br>Bedingung 2: isMobile()
 * in Themes > Layout das Merger²-Modul in der gewünschten Position einsetzen, wo ansonsten das GMap-Modul hin gekommen wäre
+
+**Optionen:**
+
+* statt der Bedingung "isMobile" kann man auch "platform" einsetzen und die Bedingungen feingranularer bestimmen z.B.<br>Inhalt 1: "Module GMap Desktop"<br>Bedingung 1: platform(desktop) && platform(tablet)<br>Inhalt 2: "Module GMap Mobil"<br>Bedingung 2: platform(mobile)
