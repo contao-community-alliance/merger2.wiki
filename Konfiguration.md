@@ -34,7 +34,7 @@ Auswahl | Beschreibung
 **Artikel von Elternseite bis zur Wurzel erben**| Ausgehend von der aktuell angezeigten Seite, wird in der Elternseite nach einem Artikel gesucht - wird dort keiner gefunden wird der Seitenbaum bist zur Wurzelseite nach einem Artikel verfolgt. Hat dieser Artikel die Option "vererbbar" gesetzt, wird dieser angezeigt. Die Anzeige kann über die Bedingungen gesteuert werden.
 **Artikel der Seite <em>oder</em> Artikel von Elternseite erben**| Diese Option ist eine Zusamenführung aus "Artikel" und "Artikel von Elternseite erben". Die Anzeige kann über die Bedingungen gesteuert werden.
 **Artikel der Seite <em>oder</em> Artikel von Elternseite bis zur Wurzel erben**| Diese Option ist eine Zusamenführung aus "Artikel" und "Artikel von Elternseite bis zur Wurzel erben". Die Anzeige kann über die Bedingungen gesteuert werden.
-Module | Bei dieser Option kann ein angelegtes FE-Modul aus allen vorhandenen Themes ausgewählt werden. Die Anzeige kann über die Bedingungen gesteuert werden.
+**Module**| Bei dieser Option kann ein angelegtes FE-Modul aus allen vorhandenen Themes ausgewählt werden. Die Anzeige kann über die Bedingungen gesteuert werden.
 
 ### Bedingungen
 
