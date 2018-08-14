@@ -19,7 +19,9 @@ Auswahl | Beschreibung
 
 ## Inhalte und Bedingungen
 
-In diesem Konfigurationsbereich können verschiedene Inhaltstypen mit Ansichtsbedingungen versehen und diese in einem komplexen Regelset kombiniert werden. Es können mehrere Eintragungen eingerichtet werden, deen Abarbeitung nacheinander erfolgt. Die Abarbeitung wird je nach eingestelltem Modus gestoppt.
+In diesem Konfigurationsbereich können verschiedene Inhaltstypen mit Ansichtsbedingungen versehen und diese in einem komplexen Regelset kombiniert werden. Es können mehrere Eintragungen eingerichtet werden, deren Abarbeitung nacheinander erfolgt. Die Abarbeitung wird je nach eingestelltem Modus gestoppt.
+
+Für die Arbeit mit den Artikeln ist es günstig, die Aufteilung des Contents in verschiedene Artikel vorzunehmen. Häufig findet man pro Layout-Spalte nur einen Artikel, welcher alle gewünschten Inhaltselemente aufnimmt. Für eine gezielte Steuerung der Anzeige ist die Aufteilung in mehrere Artikel notwendig, da nur diese z.B. vererbt werden können.
 
 Ideen für Einstellungen und den Einsatz des merger² sind in den [Beispielen](Beispiele) zu finden.
 
