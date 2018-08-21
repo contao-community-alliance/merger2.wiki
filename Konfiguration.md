@@ -14,9 +14,8 @@ Der Modus bestimmt, auf welche Weise ein Set aus Bedingungen ausgewertet wird. D
 Auswahl | Beschreibung
 ----------------------------|------------------------------------------
 **Alle auswerten**| Hier werden - wie der Name sagt - alle Bedingungen eines Regelsets abgearbeitet bzw. ausgewertet.
-**Bis zum Ersten, dessen Bedingung als "falsch" ausgewertet wird.**| Die Abarbeitung des Regelsets, wenn die erste Bedingung als "falsch" auswertet wird - das kann zum Beispiel...
-**Bis zum Ersten, dessen Bedingung als "wahr" ausgewertet wird.**| Abarbeitung des Regelsets, wenn die erste Bedingung als "wahr" auswertet wird - das kann zum Beispiel...
-
+**Bis zum Ersten, dessen Bedingung als "falsch" ausgewertet wird.**| Die Abarbeitung des Regelsets, wenn die erste Bedingung als "falsch" auswertet wird - das kann z.B. die Auswertung nach den Plattformen (platform(\<Typ>)) in einer bestimmten Reihenfolge sein, und wenn die erste Bedingung "falsch" ist, wird die Auswertung beendet
+**Bis zum Ersten, dessen Bedingung als "wahr" ausgewertet wird.**| Abarbeitung des Regelsets, wenn die erste Bedingung als "wahr" auswertet wird - das kann z.B. die Auswertung nach der root-ID (root(\<ID>))sein, und wenn anschließend keine Auswertung der übrigen Bedingungen notwendig ist.
 ## Inhalte und Bedingungen
 
 In diesem Konfigurationsbereich können verschiedene Inhaltstypen mit Ansichtsbedingungen versehen und diese in einem komplexen Regelset kombiniert werden. Es können mehrere Eintragungen eingerichtet werden, deren Abarbeitung nacheinander erfolgt. Die Abarbeitung wird je nach eingestelltem Modus gestoppt.
