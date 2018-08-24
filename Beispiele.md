@@ -18,6 +18,8 @@ Hinweis zur Arbeit von merger²: "vererben" ist nicht ganz korrekt, da die Elter
 * mit der Auswahl "Artikel von Elternseite erben" wird der Artikel nur an die nächste Ebene/Kindseite vererbt
 * mit Bedingungen wie depth kann die Tiefe der Vererbung eingeschränkt werden
 
+[[/images/example_01_de.jpg|merger² Beispiel 1]]
+
 ## FE-Module bei Mehrsprachigkeit zusammen fassen
 
 Ziel ist es, mehrere FE-Module zu einem (merger²-)Modul zusammen zu fassen. Dieses Modul kann im Seitenlayout eingebunden werden und man spart sich an der Stelle das Anlegen (und Pflegen) von mehreren Seitenlayouts bei einem mehrsprachigen Aufbau.
@@ -32,6 +34,8 @@ Die FE-Module können z.B. Login-Module sein, die je nach Sprache eine unterschi
 **Optionen:**
 
 * statt der Bedingung "root" kann man auch "language" einsetzen - zu beachten ist hier aber, wenn es mehrere Startpunkte mit der selben Sprache gibt
+
+[[/images/example_02_de.jpg|merger² Beispiel 2]]
 
 ## unterschiedlich FE-Module für Desktop und Mobil
 Ziel ist für Desktop oder Mobil unterschiedliche FE-Module anzuzeigen - das könnten z.B. zwei  Module "Google Maps" sein, welche je nach Anzeigetyp unterschiedlich konfiguriert sind.
