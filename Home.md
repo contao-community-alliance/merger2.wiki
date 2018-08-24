@@ -1,6 +1,6 @@
 ## Willkommen beim merger² wiki!
 
-[Deutsch](Übersicht.md)
+[Deutsch](Übersicht)
 
 ## Welcome to the merger² wiki!
 
