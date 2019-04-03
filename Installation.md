@@ -6,7 +6,7 @@ Nach der erfolgreichen Installation steht die Erweiterung merger² in den Fronte
 
 Für Contao 4 (ab Version 4.4) steht der merger² in der Version 4.0 zur Verfügung.
 
-Der merger² kann entweder über den Contao Manager installiert werden, in dem in der Suche `contao-community-alliance/merger2` eingegeben wird und anschließend die Installation erfolgt oder über die Konsole mit dem Befehl
+Der merger² kann entweder über den Contao Manager installiert werden, indem in der Suche `contao-community-alliance/merger2` eingegeben wird und anschließend die Installation erfolgt oder über die Konsole mit dem Befehl
 `composer update contao-community-alliance/merger2`
 bzw.
 `php web/contao-manager.phar.php composer update contao-community-alliance/merger2`.
