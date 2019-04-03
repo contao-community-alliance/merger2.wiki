@@ -1,10 +1,10 @@
 # Konfiguration
 
-Nach der erfolgreichen [Installation](Installation) steht die Erweiterung merger² in den Frontend-Moduln des Themes in der Rubrik "Verschiedenes" bereit und kann konfiguriert werden (siehe Bild).
+Nach der erfolgreichen [Installation](Installation) steht die Erweiterung merger² in den Frontend-Modulen des Themes in der Rubrik "Verschiedenes" bereit und kann konfiguriert werden (siehe Bild).
 
 [[/images/configuration_de.jpg|merger² Konfiguration]]
 
-Mit der Konfiguration wird für das Merger²-Modul festgelegt, welche Inhalte nach welchen Bedingungen angezeigt werden sollen. Inhalte beziehen sich auf Artikel und Frotend-Module. Dabei kann nicht nur ein Element mir einem Inhaltstyp mit einer Bedingung konfiguriert werden, sondern ein ganzes Set an Inhaltstypen und Bedingungen. Mit der Auswahl eines Modus wird die Abarbeitung der einzelnen Einträge eines Regelsets bestimmt.
+Mit der Konfiguration wird für das Merger²-Modul festgelegt, welche Inhalte nach welchen Bedingungen angezeigt werden sollen. Inhalte beziehen sich auf Artikel und Frotend-Module. Dabei kann nicht nur ein Element mit einem Inhaltstyp mit einer Bedingung konfiguriert werden, sondern ein ganzes Set an Inhaltstypen und Bedingungen. Mit der Auswahl eines Modus wird die Abarbeitung der einzelnen Einträge eines Regelsets bestimmt.
 
 ## Modus
 
