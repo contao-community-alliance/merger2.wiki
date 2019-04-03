@@ -22,7 +22,7 @@ Hinweis zur Arbeit von merger²: "vererben" ist nicht ganz korrekt, da die Elter
 
 ## FE-Module bei Mehrsprachigkeit zusammen fassen
 
-Ziel ist es, mehrere FE-Module zu einem (merger²-)Modul zusammen zu fassen. Dieses Modul kann im Seitenlayout eingebunden werden und man spart sich an der Stelle das Anlegen (und Pflegen) von mehreren Seitenlayouts bei einem mehrsprachigen Aufbau.
+Ziel ist es, mehrere FE-Module zu einem (merger²-)Modul zusammenzufassen. Dieses Modul kann im Seitenlayout eingebunden werden und man spart sich an der Stelle das Anlegen (und Pflegen) von mehreren Seitenlayouts bei einem mehrsprachigen Aufbau.
 
 Die FE-Module können z.B. Login-Module sein, die je nach Sprache eine unterschiedliche Weiterleitungsseite haben, Individuelle Navigation, die je Sprache unterschiedlich ist oder auch mehrere FE-Module "Eigener HTML-Code" womit man sich Konstrukte mit "{{iflang::xy}}..." erspart.
 
