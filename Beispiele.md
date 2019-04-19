@@ -37,7 +37,7 @@ Die FE-Module können z.B. Login-Module sein, die je nach Sprache eine unterschi
 
 [[/images/example_02_de.jpg|merger² Beispiel 2]]
 
-## unterschiedlich FE-Module für Desktop und Mobil
+## unterschiedliche FE-Module für Desktop und Mobil
 Ziel ist für Desktop oder Mobil unterschiedliche FE-Module anzuzeigen - das könnten z.B. zwei  Module "Google Maps" sein, welche je nach Anzeigetyp unterschiedlich konfiguriert sind.
 
 **Einstellungen:**
