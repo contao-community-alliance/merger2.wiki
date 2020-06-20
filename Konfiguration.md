@@ -4,7 +4,7 @@ Nach der erfolgreichen [Installation](Installation) steht die Erweiterung merger
 
 [[/images/configuration_de.jpg|merger² Konfiguration]]
 
-Mit der Konfiguration wird für das Merger²-Modul festgelegt, welche Inhalte nach welchen Bedingungen angezeigt werden sollen. Inhalte beziehen sich auf Artikel und Frotend-Module. Dabei kann nicht nur ein Element mit einem Inhaltstyp mit einer Bedingung konfiguriert werden, sondern ein ganzes Set an Inhaltstypen und Bedingungen. Mit der Auswahl eines Modus wird die Abarbeitung der einzelnen Einträge eines Regelsets bestimmt.
+Mit der Konfiguration wird für das Merger²-Modul festgelegt, welche Inhalte nach welchen Bedingungen angezeigt werden sollen. Inhalte beziehen sich auf Artikel und Frontend-Module. Dabei kann nicht nur ein Element mit einem Inhaltstyp mit einer Bedingung konfiguriert werden, sondern ein ganzes Set an Inhaltstypen und Bedingungen. Mit der Auswahl eines Modus wird die Abarbeitung der einzelnen Einträge eines Regelsets bestimmt.
 
 ## Modus
 
