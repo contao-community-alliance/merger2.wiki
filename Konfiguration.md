@@ -53,7 +53,7 @@ Funktion | Parameter | Beschreibung
 **isMobile**|**cookieOnly** Wenn "true" wird nur der Wert TL_VIEW ausgewertet. Andernfalls könnte der User-Agent die mobile Ansicht aktivieren, wenn ein mobiles Layout vorhanden ist.|Testet, ob die Seite als mobile Variante ausgegeben wird;<br>z.B. isMobile() oder isMobile(1) - als Umkehrung: !isMobile()
 **language**|**language** Sprache der Seite (ISO-Kürzel)| Testet die Sprache der Seite;<br>z.B language(en)
 **page**|**pageId** Seiten-ID oder Alias|Testet eine Seite auf seine ID oder den Alias;<br>z.B. page(1) oder page(home)
-**pageInPath**|**pageId** Seiten-ID oder Alias|Testet, ob eine Seite im Seitenpfad einer anderen Seite mit ID oder den Alias gehört;<br>z.B. page(1) oder page(home)
+**pageInPath**|**pageId** Seiten-ID oder Alias|Testet, ob eine Seite im Seitenpfad einer anderen Seite mit ID oder den Alias gehört;<br>z.B. pageInPath(1) oder pageInPath(home)
 **platform**|**platform** Plattform-Typ: desktop, tablet, smartphone or mobile| Testet den Platform-Typ des Browsers;<br>z.B. platform(tablet)
 **root**|**pageId** Seiten-ID oder Alias|Testet, ob eine Seite zu einer Wurzelseite gehört;<br>z.B. root(1) oder root(home)
 
